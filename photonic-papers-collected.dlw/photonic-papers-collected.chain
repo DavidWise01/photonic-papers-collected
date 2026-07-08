@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 149
+slug  : photonic-papers-collected
+seal  : e67d4807d4c4b3e2266577ab389a2798993b6d4438c0aea6cfaee9f318aa9f01
+prev  : 8fcd30799883f2c07849a3a6a64c2c3eaea7136b184bf024a6a849545ab3b8d9
+link  : e333fe62c841091f4661752b9de3322498b3936f84961139080acfc0b8806834
+head  : 3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
